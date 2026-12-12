@@ -57,9 +57,9 @@
 	<link rel="stylesheet" href="css/style.css">
 	<link rel="stylesheet" href="css/legendary.css">
 
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.css"></noscript>
 
-  	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.2/css/swiper.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.2/css/swiper.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.2/css/swiper.min.css"></noscript>
 
 
 
@@ -81,8 +81,6 @@
 
 	<script defer src="https://www.liv-ing.com/dist/jquery.validate.js"></script>
 
-	<script defer src="https://www.liv-ing.com/dist/additional-methods.js"></script>
-
 
 
 	<script defer src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.js"></script>
@@ -94,10 +92,6 @@
     <script defer src="lib/script.js" type="text/javascript"></script>
 
 	<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.4/plugins/ScrollToPlugin.min.js"></script>
-
-
-
-    <script defer src="https://www.liv-ing.com/lib/isMobile.js" type="text/javascript"></script>
 
     <!-- <script src="lib/seccion_video.js" type="text/javascript"></script> -->
 
@@ -451,18 +445,19 @@
 				  <!-- Swiper -->
 
 				  <div class="swiper-container">
+                    <style>.swiper-slide:has(template.slide-media) { aspect-ratio: 1560 / 1242; }</style>
 
 				    <div class="swiper-wrapper">
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_1.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_1.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
+                      <div class="swiper-slide"><template class="slide-media"><picture><source srcset="https://www.liv-ing.com/images/slide_1.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_1.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></template><noscript><picture><source srcset="https://www.liv-ing.com/images/slide_1.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_1.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></noscript></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_2.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_2.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
+                      <div class="swiper-slide"><template class="slide-media"><picture><source srcset="https://www.liv-ing.com/images/slide_2.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_2.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></template><noscript><picture><source srcset="https://www.liv-ing.com/images/slide_2.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_2.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></noscript></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_3.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_3.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
+                      <div class="swiper-slide"><template class="slide-media"><picture><source srcset="https://www.liv-ing.com/images/slide_3.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_3.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></template><noscript><picture><source srcset="https://www.liv-ing.com/images/slide_3.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_3.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></noscript></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_4.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_4.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
+                      <div class="swiper-slide"><template class="slide-media"><picture><source srcset="https://www.liv-ing.com/images/slide_4.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_4.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></template><noscript><picture><source srcset="https://www.liv-ing.com/images/slide_4.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_4.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></noscript></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_5.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_5.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
+                      <div class="swiper-slide"><template class="slide-media"><picture><source srcset="https://www.liv-ing.com/images/slide_5.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_5.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></template><noscript><picture><source srcset="https://www.liv-ing.com/images/slide_5.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_5.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></noscript></div>
 
 				    </div>
 
@@ -907,33 +902,54 @@
 
   <script>
     document.addEventListener('DOMContentLoaded', function () {
-      function initHomeSwiper() {
-        if (typeof window.Swiper !== 'function') {
-          return false;
-        }
-        new Swiper('.swiper-container', {
-          spaceBetween: 0,
-          slidesPerView: 'auto',
-          centeredSlides: true,
-          loop: true,
-          grabCursor: true,
-          autoplay: 3000,
-          autoplayDisableOnInteraction: false,
-          speed: 800,
-          breakpoints: {
-            768: {
-              slidesPerView: 1,
-              centeredSlides: false,
-              autoplay: 2500
-            }
-          }
+      const rail = document.querySelector('.swiper-container');
+      if (!rail) return;
+      function startGallery() {
+        rail.querySelectorAll('template.slide-media').forEach(function (item) {
+          item.replaceWith(item.content.cloneNode(true));
         });
-        return true;
-      }
+        if (typeof Swiper !== 'function') {
+          rail.style.overflowX = 'auto';
+          return;
+        }
 
-      if (!initHomeSwiper()) {
-        window.setTimeout(initHomeSwiper, 450);
+        function initHomeSwiper() {
+          if (typeof window.Swiper !== 'function') {
+            return false;
+          }
+          new Swiper('.swiper-container', {
+            preloadImages: false,
+            spaceBetween: 0,
+            slidesPerView: 'auto',
+            centeredSlides: true,
+            loop: true,
+            grabCursor: true,
+            autoplay: 3000,
+            autoplayDisableOnInteraction: false,
+            speed: 800,
+            breakpoints: {
+              768: {
+                slidesPerView: 1,
+                centeredSlides: false,
+                autoplay: 2500
+              }
+            }
+          });
+          return true;
+        }
+
+        if (!initHomeSwiper()) {
+          window.setTimeout(initHomeSwiper, 450);
+        }
       }
+      if (!('IntersectionObserver' in window)) return startGallery();
+      const observer = new IntersectionObserver(function (entries) {
+        if (entries.some(function (item) { return item.isIntersecting; })) {
+          observer.disconnect();
+          startGallery();
+        }
+      }, {rootMargin:'700px 0px'});
+      observer.observe(rail);
     });
   </script>
 <script>
