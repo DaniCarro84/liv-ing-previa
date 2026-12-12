@@ -793,7 +793,7 @@ body {
         clear: both;
         content: "";
         display: block; }
-      #wrapper #sec_llamamos #cont_sec_llamamos h1 {
+      #wrapper #sec_llamamos #cont_sec_llamamos h2 {
         font-family: Arial, sans-serif; font-weight: bold;
         font-size: 40px;
         color: #FFFFFF;
@@ -802,13 +802,13 @@ body {
         float: left;
         margin: 7px 0px 0px 0px; }
         @media only screen and (max-width: 1024px) {
-          #wrapper #sec_llamamos #cont_sec_llamamos h1 {
+          #wrapper #sec_llamamos #cont_sec_llamamos h2 {
             float: none;
             text-align: center;
             width: 95%;
             margin: 0px auto 60px auto; } }
         @media only screen and (max-width: 768px) {
-          #wrapper #sec_llamamos #cont_sec_llamamos h1 {
+          #wrapper #sec_llamamos #cont_sec_llamamos h2 {
             font-size: 34px; } }
       #wrapper #sec_llamamos #cont_sec_llamamos .btn_llamamos {
         float: right;
@@ -1194,7 +1194,7 @@ textarea:-webkit-autofill:focus,
     #wrapper #footer #redes {
       position: relative;
       float: right;
-      width: 35px;
+      width: auto;
       text-align: right;
       white-space: nowrap; }
       #wrapper #footer #redes #ico_facebook {
@@ -1438,5 +1438,4 @@ textarea:-webkit-autofill:focus,
 								padding: 0px 10px 0px 0px;
 							}*/ }
 
-#wrapper #footer #redes, #wrapper #footer #contFoo #redes { width: auto; }
 #wrapper :focus-visible, #overbox3 :focus-visible { outline: 3px solid #00534d; outline-offset: 3px; box-shadow: 0 0 0 3px white; }

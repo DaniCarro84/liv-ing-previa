@@ -536,7 +536,7 @@
 
 						<p class="txt_plan">Analizamos contigo zona, presupuesto y potencial real del inmueble para comprar con criterio y sin improvisaciones.</p>
 
-						<a href="https://www.liv-ing.com/hazteunliving/">Conseguir mi hogar a medida</a>
+						<a href="./hazteunliving/">Conseguir mi hogar a medida</a>
 
 					</div>
 
@@ -548,7 +548,7 @@
 
 						<p class="txt_plan">Definimos distribución, acabados y coste final antes de ejecutar para que tomes decisiones con seguridad total.</p>
 
-						<a href="https://www.liv-ing.com/hazteunliving/">Conseguir mi hogar a medida</a>
+						<a href="./hazteunliving/">Conseguir mi hogar a medida</a>
 
 					</div>
 
@@ -560,7 +560,7 @@
 
 						<p class="txt_plan">Coordinamos búsqueda, diseño, obra y financiación para que recibas tu hogar terminado y listo para entrar.</p>
 
-						<a href="https://www.liv-ing.com/hazteunliving/">Conseguir mi hogar a medida</a>
+						<a href="./hazteunliving/">Conseguir mi hogar a medida</a>
 
 					</div>
 
@@ -568,7 +568,7 @@
 
 				<div class="titular metodo-cta-wrap" style="margin-bottom:0px;">
 					<p class="metodo-copy">Consigue tu hogar a tu gusto con el Método Living.</p>
-					<a class="metodo-cta" href="https://www.liv-ing.com/hazteunliving/">Activar Método Living</a>
+					<a class="metodo-cta" href="./hazteunliving/">Activar Método Living</a>
 				</div>
 
 			</div><!-- Cierre  cont_sec4 -->
@@ -940,6 +940,10 @@
   </script>
 <script>
 document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') {
+    const toggle = document.querySelector('.mobile-nav[aria-expanded="true"]');
+    if (toggle) { toggle.click(); toggle.focus(); }
+  }
   if (e.target.matches('[role="button"][tabindex="0"]') && (e.key === 'Enter' || e.key === ' ')) {
     e.preventDefault();
     if (!e.repeat) e.target.click();

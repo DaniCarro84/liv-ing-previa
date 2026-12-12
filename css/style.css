@@ -1541,7 +1541,7 @@ textarea:-webkit-autofill:focus,
     #wrapper #footer #redes {
       position: relative;
       float: right;
-      width: 35px;
+      width: auto;
       text-align: right;
       white-space: nowrap; }
       #wrapper #footer #redes #ico_facebook {
@@ -1784,5 +1784,8 @@ textarea:-webkit-autofill:focus,
 								padding: 0px 10px 0px 0px;
 							}*/ }
 
-#wrapper #footer #redes, #wrapper #footer #contFoo #redes { width: auto; }
 #wrapper :focus-visible, #overbox3 :focus-visible { outline: 3px solid #00534d; outline-offset: 3px; box-shadow: 0 0 0 3px white; }
+
+@media (max-width: 768px) {
+  .mobile-nav[aria-expanded="false"] + #menu { visibility: hidden; }
+}
