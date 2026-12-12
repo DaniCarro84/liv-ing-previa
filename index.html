@@ -13,6 +13,8 @@
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="https://www.liv-ing.com/images/bg_home_mobile.jpg" as="image" fetchpriority="high" media="(max-width: 768px)">
+    <link rel="preload" href="https://www.liv-ing.com/images/bg_home.png" as="image" fetchpriority="high" media="(width > 768px)">
 
 
 
@@ -62,7 +64,6 @@
 
 
     <link rel="shortcut icon" href="https://www.liv-ing.com/favicon.ico" />
-	<link rel="preload" as="image" href="https://www.liv-ing.com/images/bg_home.webp" type="image/webp" />
 
 	<link rel="icon" type="image/png" href="https://www.liv-ing.com/favicon-32x32.png" sizes="32x32" />
 
@@ -114,15 +115,14 @@
 
 	<script>
 
-		window.onload = function () {
+		document.addEventListener('DOMContentLoaded', function () {
 
 			site_.init();
 
 			// sec_video_.init();
 
 			sec_faq_.init();
-
-		}
+        });
 
 	</script>
 
@@ -422,7 +422,7 @@
 
 				<div id="img_sec1">
 
-					<img src="https://www.liv-ing.com/images/mapa.gif" alt="">		
+					<img data-near="https://www.liv-ing.com/images/mapa.gif" width="828" height="924" style="height:auto;aspect-ratio:828/924" decoding="async" alt=""><noscript><style>img[data-near]{display:none!important}</style><img src="https://www.liv-ing.com/images/mapa.gif" alt=""></noscript>
 
 				</div>
 
@@ -454,15 +454,15 @@
 
 				    <div class="swiper-wrapper">
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_1.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_1.jpg" alt="" loading="lazy" decoding="async"></picture></div>
+				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_1.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_1.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_2.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_2.jpg" alt="" loading="lazy" decoding="async"></picture></div>
+				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_2.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_2.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_3.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_3.jpg" alt="" loading="lazy" decoding="async"></picture></div>
+				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_3.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_3.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_4.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_4.jpg" alt="" loading="lazy" decoding="async"></picture></div>
+				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_4.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_4.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
 
-				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_5.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_5.jpg" alt="" loading="lazy" decoding="async"></picture></div>
+				      <div class="swiper-slide"><picture><source srcset="https://www.liv-ing.com/images/slide_5.webp" type="image/webp"><img src="https://www.liv-ing.com/images/slide_5.jpg" alt="" loading="lazy" decoding="async" fetchpriority="low"></picture></div>
 
 				    </div>
 
@@ -496,7 +496,7 @@
 
 				<div id="img_sec3">
 
-					<img src="https://www.liv-ing.com/images/img_sec3.png" alt="">		
+					<img data-near="https://www.liv-ing.com/images/img_sec3.png" width="1174" height="1320" style="height:auto;aspect-ratio:1174/1320" decoding="async" alt=""><noscript><style>img[data-near]{display:none!important}</style><img src="https://www.liv-ing.com/images/img_sec3.png" alt=""></noscript>
 
 				</div>
 
@@ -903,12 +903,10 @@
 
 	<script defer src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.2/js/swiper.min.js"></script>
 
-	<script defer src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.4.2/js/swiper.jquery.min.js"></script>
-
   <!-- Initialize Swiper -->
 
   <script>
-    window.addEventListener('load', function () {
+    document.addEventListener('DOMContentLoaded', function () {
       function initHomeSwiper() {
         if (typeof window.Swiper !== 'function') {
           return false;
@@ -949,6 +947,31 @@ document.addEventListener('keydown', function (e) {
     if (!e.repeat) e.target.click();
   }
 });
+</script>
+<script>
+(function () {
+  const images = document.querySelectorAll('img[data-near]');
+  function reveal(img) {
+    img.src = img.dataset.near;
+    img.removeAttribute('data-near');
+  }
+  if (!('IntersectionObserver' in window)) {
+    images.forEach(reveal);
+    return;
+  }
+  const observer = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      observer.unobserve(entry.target);
+      reveal(entry.target);
+    });
+  }, {rootMargin:'450px 0px'});
+  images.forEach(function (img) { observer.observe(img); });
+  window.addEventListener('beforeprint', function () {
+    observer.disconnect();
+    document.querySelectorAll('img[data-near]').forEach(reveal);
+  });
+})();
 </script>
 </body>
 
