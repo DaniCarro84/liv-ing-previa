@@ -371,6 +371,7 @@ body {
     max-height: 700px;
     color: #fff;
     background: url(https://www.liv-ing.com/hazteunliving/images/bg_home.jpg) center center no-repeat;
+        background-image: image-set(url("../../media/a27e75f31d.avif") type("image/avif"), url("https://www.liv-ing.com/hazteunliving/images/bg_home.jpg") 1x);
     background-size: cover;
     display: flex;
     justify-content: center;
@@ -379,6 +380,7 @@ body {
     @media only screen and (max-width: 768px) {
       #wrapper #seccion_video {
         background: url(https://www.liv-ing.com/hazteunliving/images/bg_home_mobile.jpg) top center no-repeat;
+        background-image: image-set(url("../../media/1aa9a602fd.avif") type("image/avif"), url("https://www.liv-ing.com/hazteunliving/images/bg_home_mobile.jpg") 1x);
         background-size: cover; } }
     #wrapper #seccion_video #cont_video {
       width: 90%;
