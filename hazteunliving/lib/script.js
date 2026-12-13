@@ -48,7 +48,9 @@
 		btn_site: function() {
 
 			this.btn_llamamos.click(function(){
-				TweenMax.to(window, 1, {scrollTo:{y:"#sec_formulario" , offsetY:site.pos_form , autoKill:false}});
+				const block = document.getElementById('sec_formulario');
+                const top = block.getBoundingClientRect().top + window.scrollY - site.pos_form;
+                window.scrollTo({top, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
 			}); 
 		},
 
