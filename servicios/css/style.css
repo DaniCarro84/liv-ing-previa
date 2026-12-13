@@ -38,15 +38,15 @@ table {
 a:focus, button:focus, input:focus {
   outline: 0px; }
 
+@font-face { font-family: 'Metropolis-Bold'; font-display: swap; src: url('../../media/fonts/Metropolis-Bold.woff') format('woff'); }
 
+@font-face { font-family: 'Metropolis-Regular'; font-display: swap; src: url('../../media/fonts/Metropolis-Regular.woff') format('woff'); }
 
+@font-face { font-family: 'Metropolis-Light'; font-display: swap; src: url('../../media/fonts/Metropolis-Light.woff') format('woff'); }
 
+@font-face { font-family: 'Metropolis-Medium'; font-display: swap; src: url('../../media/fonts/Metropolis-Medium.woff') format('woff'); }
 
-
-
-
-
-
+@font-face { font-family: 'Metropolis-SemiBold'; font-display: swap; src: url('../../media/fonts/Metropolis-SemiBold.woff') format('woff'); }
 
 html {
   font-size: 62.5%;
@@ -57,7 +57,7 @@ html {
   /*overflow-y: auto; -webkit-overflow-scrolling: touch;*/ }
 
 body {
-  font-family: Arial, sans-serif;
+  font-family: "Metropolis-Medium";
   background-color: #fff;
   /*overflow-y: auto; -webkit-overflow-scrolling: touch;*/
   background-color: #F7F7F7; }
@@ -404,7 +404,7 @@ body {
           #wrapper #seccion_video #cont_video #titular_home {
             width: 100%; } }
         #wrapper #seccion_video #cont_video #titular_home h1 {
-          font-family: Arial, sans-serif; font-weight: bold;
+          font-family: "Metropolis-Bold";
           font-size: 62px;
           color: #FFFFFF;
           line-height: 75px;
@@ -428,7 +428,7 @@ body {
             #wrapper #seccion_video #cont_video #titular_home h1 {
               font-size: 42px; } }
         #wrapper #seccion_video #cont_video #titular_home h2 {
-          font-family: Arial, sans-serif;
+          font-family: "Metropolis-Medium";
           font-size: 18px;
           color: #FFFFFF;
           line-height: 30px;
@@ -470,7 +470,7 @@ body {
           #wrapper #sec_4 #cont_sec4 .titular {
             width: 100%; } }
         #wrapper #sec_4 #cont_sec4 .titular h2 {
-          font-family: Arial, sans-serif; font-weight: bold;
+          font-family: "Metropolis-Bold";
           font-size: 46px;
           color: #00D7C4;
           text-align: center;
@@ -489,7 +489,7 @@ body {
               font-size: 34px;
               line-height: 40px; } }
         #wrapper #sec_4 #cont_sec4 .titular p {
-          font-family: Arial, sans-serif;
+          font-family: "Metropolis-Regular";
           font-size: 18px;
           color: #323232;
           line-height: 32px;
@@ -540,14 +540,14 @@ body {
               border-right: none;
               border-bottom: solid 1px #EAEAEA; } }
           #wrapper #sec_4 #cont_sec4 #cont_plan .plan h3 {
-            font-family: Arial, sans-serif; font-weight: bold;
+            font-family: "Metropolis-Bold";
             font-size: 28px;
             color: #323232;
             line-height: 38px;
             width: 90%;
             margin: 0 auto; }
           #wrapper #sec_4 #cont_sec4 #cont_plan .plan p {
-            font-family: Arial, sans-serif;
+            font-family: "Metropolis-Regular";
             font-size: 16px;
             color: #323232;
             margin: 25px auto;
@@ -567,11 +567,11 @@ body {
           #wrapper #sec_4 #cont_sec4 #cont_plan .plan .txt_plan {
             min-height: 120px; }
           #wrapper #sec_4 #cont_sec4 #cont_plan .plan .precio {
-            font-family: Arial, sans-serif; font-weight: bold;
+            font-family: "Metropolis-Bold";
             font-size: 38px;
             color: #00D7C4; }
           #wrapper #sec_4 #cont_sec4 #cont_plan .plan a {
-            font-family: Arial, sans-serif; font-weight: bold;
+            font-family: "Metropolis-SemiBold";
             font-size: 16px;
             color: #323232;
             line-height: 28px; }
@@ -627,7 +627,7 @@ body {
             padding: 45px 0px 30px 0px;
             max-width: 90%; } }
         #wrapper #sec_formulario #cont_formulario .titular h2 {
-          font-family: Arial, sans-serif;
+          font-family: "Metropolis-Medium";
           font-size: 18px;
           color: #323232;
           text-align: left; }
@@ -699,7 +699,7 @@ body {
               background-color: #fff;
               padding: 15px 0px !important;
               max-width: 330px;
-              font-family: Arial, sans-serif;
+              font-family: "Metropolis-Regular";
               font-size: 16px;
               color: #B0B0B0;
               -webkit-border-radius: 0px;
@@ -763,7 +763,7 @@ textarea:-webkit-autofill:focus,
                 float: left;
                 margin: 4px 0px 0px 15px;
                 text-align: left;
-                font-family: Arial, sans-serif;
+                font-family: "Metropolis-Regular";
                 font-size: 13px;
                 color: #323232; }
                 @media only screen and (max-width: 1024px) {
@@ -800,7 +800,7 @@ textarea:-webkit-autofill:focus,
               -webkit-border-radius: 100px;
               -moz-border-radius: 100px;
               border-radius: 100px;
-              font-family: Arial, sans-serif;
+              font-family: "Metropolis-Medium";
               font-size: 16px;
               text-align: center;
               border: 1px solid #00D7C4;
@@ -823,7 +823,7 @@ textarea:-webkit-autofill:focus,
                   max-width: 357px; } }
           #wrapper #sec_formulario #cont_formulario #formulario .cmxform #nombre-error {
             position: relative;
-            font-family: Arial, sans-serif;
+            font-family: "Metropolis-Medium";
             font-size: 13px;
             color: #00D7C4;
             width: 90%;
@@ -834,7 +834,7 @@ textarea:-webkit-autofill:focus,
                 margin: 10px 0px 0px 0px; } }
           #wrapper #sec_formulario #cont_formulario #formulario .cmxform #telefono-error {
             position: relative;
-            font-family: Arial, sans-serif;
+            font-family: "Metropolis-Medium";
             font-size: 13px;
             color: #00D7C4;
             width: 90%;
@@ -849,7 +849,7 @@ textarea:-webkit-autofill:focus,
                 margin: 10px 0px 0px 0px; } }
           #wrapper #sec_formulario #cont_formulario #formulario .cmxform #email-error {
             position: relative;
-            font-family: Arial, sans-serif;
+            font-family: "Metropolis-Medium";
             font-size: 13px;
             color: #00D7C4;
             width: 93%;
@@ -868,7 +868,7 @@ textarea:-webkit-autofill:focus,
           #wrapper #sec_formulario #cont_formulario #formulario .cmxform #agree-error {
             position: relative;
             width: 100%;
-            font-family: Arial, sans-serif;
+            font-family: "Metropolis-Medium";
             font-size: 13px;
             color: #00D7C4;
             margin: 5px 0px 0px 15px;
@@ -938,7 +938,7 @@ textarea:-webkit-autofill:focus,
               width: 100%;
               margin: 65px 0px 0px 0px; } }
           #wrapper #footer #contFoo #cont_elemFooter .elemFooter li {
-            font-family: Arial, sans-serif;
+            font-family: "Metropolis-Regular";
             font-size: 14px;
             color: #323232;
             line-height: 30px;
@@ -1020,7 +1020,7 @@ textarea:-webkit-autofill:focus,
       width: 20px;
       cursor: pointer; }
     #overbox3 #infobox3 p {
-      font-family: Arial, sans-serif;
+      font-family: "Metropolis-Regular";
       color: #323232;
       line-height: 20px;
       font-size: 14px;
@@ -1068,7 +1068,7 @@ textarea:-webkit-autofill:focus,
     transition: all .3s ease-out;
     text-align: center; }
     #gracias #cont_gracias h3 {
-      font-family: Arial, sans-serif; font-weight: bold;
+      font-family: "Metropolis-Bold";
       font-size: 34px;
       color: #323232;
       letter-spacing: 0;
@@ -1077,7 +1077,7 @@ textarea:-webkit-autofill:focus,
       margin: 40px 0px; }
     #gracias #cont_gracias p {
       opacity: 0.8;
-      font-family: Arial, sans-serif;
+      font-family: "Metropolis-Regular";
       font-size: 16px;
       color: #323232;
       letter-spacing: 0;
@@ -1088,7 +1088,7 @@ textarea:-webkit-autofill:focus,
     #gracias #cont_gracias #btn_gracias {
       position: relative;
       margin: 0 auto;
-      font-family: Arial, sans-serif;
+      font-family: "Metropolis-Medium";
       border: 1px solid #00D7C4;
       -webkit-border-radius: 100px;
       -moz-border-radius: 100px;
@@ -1148,13 +1148,13 @@ textarea:-webkit-autofill:focus,
       .planFancy .cont_planFancy {
         padding: 0px; } }
     .planFancy .cont_planFancy p.precio {
-      font-family: Arial, sans-serif; font-weight: bold;
+      font-family: "Metropolis-SemiBold";
       font-size: 14px;
       color: #00D7C4;
       letter-spacing: 0;
       padding: 20px 0px 0px 0px; }
     .planFancy .cont_planFancy h3 {
-      font-family: Arial, sans-serif; font-weight: bold;
+      font-family: "Metropolis-Bold";
       font-size: 28px;
       color: #323232;
       letter-spacing: 0;
@@ -1172,13 +1172,13 @@ textarea:-webkit-autofill:focus,
         .planFancy .cont_planFancy .cont_ulplan {
           width: 100%; } }
       .planFancy .cont_planFancy .cont_ulplan p {
-        font-family: Arial, sans-serif; font-weight: bold;
+        font-family: "Metropolis-SemiBold";
         font-size: 16px;
         color: #323232;
         letter-spacing: 0;
         line-height: 28px; }
       .planFancy .cont_planFancy .cont_ulplan li {
-        font-family: Arial, sans-serif;
+        font-family: "Metropolis-Regular";
         font-size: 16px;
         color: #323232;
         letter-spacing: 0;
@@ -1193,3 +1193,24 @@ textarea:-webkit-autofill:focus,
 							}*/ }
 
 #wrapper :focus-visible, #overbox3 :focus-visible { outline: 3px solid #00534d; outline-offset: 3px; box-shadow: 0 0 0 3px white; }
+
+/* Preserve the desktop grid while keeping both social icons inside the viewport. */
+@media (min-width: 1025px) {
+  #wrapper #footer #redes, #wrapper #footer #contFoo #redes {
+    width: 35px; display: flex; justify-content: flex-end; gap: 4px;
+  }
+  #wrapper #footer #redes > div { flex: none; }
+}
+#overbox3 a[onclick], #gracias #cont_gracias #btn_gracias,
+#wrapper .btn_llamamos > p, #wrapper #txt_sec2 .numerito,
+#wrapper #cont_sec1 > .titular > h2, #wrapper #cont_sec4 > .titular > h2,
+#wrapper #cont_sec5 > .titular > h2, #wrapper #txt_sec2 .titular h2 span {
+  color: #006e66 !important;
+}
+#wrapper #cont_sec6 > .titular > h2, #wrapper #cont_sec_llamamos > h2 {
+  color: #073934 !important;
+}
+#wrapper #sec_4 .metodo-cta, #gracias #cont_gracias #btn_gracias:hover {
+  background-color: #006e66 !important;
+  color: white !important;
+}

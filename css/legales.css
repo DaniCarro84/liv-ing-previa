@@ -39,15 +39,15 @@ table {
 a:focus, button:focus, input:focus {
   outline: 0px; }
 
+@font-face { font-family: 'Metropolis-Bold'; font-display: swap; src: url('../media/fonts/Metropolis-Bold.woff') format('woff'); }
 
+@font-face { font-family: 'Metropolis-Regular'; font-display: swap; src: url('../media/fonts/Metropolis-Regular.woff') format('woff'); }
 
+@font-face { font-family: 'Metropolis-Light'; font-display: swap; src: url('../media/fonts/Metropolis-Light.woff') format('woff'); }
 
+@font-face { font-family: 'Metropolis-Medium'; font-display: swap; src: url('../media/fonts/Metropolis-Medium.woff') format('woff'); }
 
-
-
-
-
-
+@font-face { font-family: 'Metropolis-SemiBold'; font-display: swap; src: url('../media/fonts/Metropolis-SemiBold.woff') format('woff'); }
 
 .legales
 {

@@ -72,7 +72,7 @@
   border-radius: 999px;
   background: var(--living-soft);
   color: var(--living-turquoise);
-  font-family: Arial, sans-serif; font-weight: bold;
+  font-family: "Metropolis-SemiBold";
   font-size: 13px;
   line-height: 1;
   letter-spacing: 0.04em;
@@ -82,7 +82,7 @@
 
 #wrapper #sec_4.metodo-living-block .metodo-title {
   color: var(--living-ink);
-  font-family: Arial, sans-serif; font-weight: bold;
+  font-family: "Metropolis-Bold";
   font-size: 29px;
   line-height: 33px;
 }
@@ -114,7 +114,7 @@
   border: 1px solid var(--living-turquoise);
   color: var(--living-turquoise);
   text-decoration: none;
-  font-family: Arial, sans-serif; font-weight: bold;
+  font-family: "Metropolis-SemiBold";
   transition: all 0.25s ease;
   text-align: center;
   line-height: 1.2;
@@ -135,7 +135,7 @@
 
 #wrapper #sec_4.metodo-living-block .metodo-copy {
   color: var(--living-turquoise);
-  font-family: Arial, sans-serif; font-weight: bold;
+  font-family: "Metropolis-SemiBold";
   font-size: 18px;
   line-height: 30px;
   margin: 0 auto 20px;
@@ -151,7 +151,7 @@
   border-radius: 999px;
   background: var(--living-turquoise);
   color: #fff;
-  font-family: Arial, sans-serif; font-weight: bold;
+  font-family: "Metropolis-Bold";
   letter-spacing: 0.02em;
   text-decoration: none;
   box-shadow: 0 14px 26px rgba(0, 0, 0, 0.14);
