@@ -367,7 +367,7 @@ body {
     min-height: 600px;
     color: #fff;
     background: url(https://www.liv-ing.com/images/bg_home.png) center center no-repeat;
-        background-image: image-set(url("../media/68a1773e48.avif") type("image/avif"), url("https://www.liv-ing.com/images/bg_home.png") 1x);
+        background-image: image-set(url("../media/a0822ea3a5.avif") type("image/avif"), url("https://www.liv-ing.com/images/bg_home.png") 1x);
     background-size: cover;
     display: flex;
     justify-content: center;
