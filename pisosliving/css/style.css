@@ -371,7 +371,7 @@ body {
     min-height: 400px;
     max-height: 700px;
     color: #fff;
-    background: url(https://www.liv-ing.com/pisosliving/images/bg_home.jpg) center center no-repeat;
+    background: url(../images/bg_home.jpg) center center no-repeat;
     background-size: cover;
     display: flex;
     justify-content: center;
@@ -379,7 +379,7 @@ body {
     /* cierre cont_video */ }
     @media only screen and (max-width: 768px) {
       #wrapper #seccion_video {
-        background: url(https://www.liv-ing.com/pisosliving/images/bg_home_mobile.jpg) top center no-repeat;
+        background: url(../images/bg_home_mobile.jpg) top center no-repeat;
         background-size: cover; } }
     #wrapper #seccion_video #cont_video {
       width: 90%;
@@ -756,7 +756,7 @@ textarea:-webkit-autofill:focus,
               #wrapper #sec_formulario #cont_formulario #formulario .cmxform .checkForm .custom-checkbox input[type="checkbox"] {
                 display: none; }
               #wrapper #sec_formulario #cont_formulario #formulario .cmxform .checkForm .custom-checkbox input[type="checkbox"]:checked ~ .icon:before {
-                background: url(https://www.liv-ing.com/pisosliving/images/check.png) center center no-repeat; }
+                background: url(../images/check.png) center center no-repeat; }
               #wrapper #sec_formulario #cont_formulario #formulario .cmxform .checkForm .custom-checkbox p {
                 float: left;
                 margin: 4px 0px 0px 15px;
@@ -1183,9 +1183,9 @@ textarea:-webkit-autofill:focus,
         margin: 10px 0px 0px 0px;
         padding: 0px 0px 0px 30px;
         line-height: 30px;
-        background: url(https://www.liv-ing.com/pisosliving/images/check_plan.png) no-repeat 0px 8px;
+        background: url(../images/check_plan.png) no-repeat 0px 8px;
         /*			&:before
 							{
-								content:  url(https://www.liv-ing.com/pisosliving/images/check_plan.png);
+								content:  url(../images/check_plan.png);
 								padding: 0px 10px 0px 0px;
 							}*/ }
