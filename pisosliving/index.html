@@ -5,13 +5,12 @@
 <head>
 <meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; base-uri 'none'">
-<script>document.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation()},true)</script>
 
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="preload" href="../media/83163fd235.avif" type="image/avif" as="image" fetchpriority="high" media="(max-width: 768px)">
-    <link rel="preload" href="../media/c94fda4e61.avif" type="image/avif" as="image" fetchpriority="high" media="(width > 768px)">
+    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1">
+    <link rel="preload" as="image" fetchpriority="high" media="(max-width: 768px)" href="https://www.liv-ing.com/pisosliving/images/bg_home_mobile.jpg">
+    <link rel="preload" as="image" fetchpriority="high" media="(width > 768px)" href="https://www.liv-ing.com/pisosliving/images/bg_home.jpg">
 
 
 
@@ -43,15 +42,15 @@
 
 
 
-	
-	
+	<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+	<link rel="preconnect" href="https://code.jquery.com" crossorigin>
 	
 	
 	
 
 	<link rel="stylesheet" href="css/style.css">
 
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.css" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.css"></noscript>
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.css" />
 
 
 
@@ -73,6 +72,8 @@
 
 	<script defer src="https://www.liv-ing.com/pisosliving/dist/jquery.validate.js"></script>
 
+	<script defer src="https://www.liv-ing.com/pisosliving/dist/additional-methods.js"></script>
+
 
 
 	<script defer src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.3.5/jquery.fancybox.min.js"></script>
@@ -83,6 +84,10 @@
 
 	<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/1.20.4/plugins/ScrollToPlugin.min.js"></script>
 
+
+
+    <script defer src="https://www.liv-ing.com/pisosliving/lib/isMobile.js" type="text/javascript"></script>
+
     <script defer src="lib/funtionUtilities.js" type="text/javascript"></script>
 
 	<script defer src="lib/cookies.js" type="text/javascript"></script>
@@ -91,10 +96,11 @@
 
 	<script>
 
-		document.addEventListener('DOMContentLoaded', function () {
+		window.onload = function () {
 
 			site_.init();
-        });
+
+		}
 
 	</script>
 
@@ -163,9 +169,9 @@
 
 	    <div id="infobox3">
 
-             <a role="button" tabindex="0" aria-label="Cerrar sin aceptar" onclick="popbox3();" class="cierreCookies"><img src="https://www.liv-ing.com/pisosliving/images/cierre.png" alt=""></a>
+	         <a onclick="aceptar_cookies();" class="cierreCookies"><img src="https://www.liv-ing.com/pisosliving/images/cierre.png" alt=""></a>
 
-            <p>Esta web utiliza <a href="cookies.html" class="link_cookies">cookies</a> para mejorar nuestros servicios y analizar la navegación. <a role="button" tabindex="0" onclick="aceptar_cookies();">Aceptar</a>
+	        <p>Esta web utiliza <a href="cookies.html" class="link_cookies">cookies</a> para mejorar nuestros servicios y analizar la navegación. <a onclick="aceptar_cookies();">Aceptar</a>
 
 			</p>
 
@@ -187,7 +193,7 @@
 
 				<div id="logo">
 
-					<a aria-label="Inicio de Living" href="../">
+					<a href="../">
 
 						<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/" x="0px" y="0px" width="92.2px" height="18.1px" viewBox="0 0 92.2 18.1" style="enable-background:new 0 0 92.2 18.1;" xml:space="preserve">
 
@@ -264,11 +270,11 @@
 
 				<div id="formulario">
 
-					<form class="cmxform" id="signupForm" method="post" action="#">
+					<form class="cmxform" id="signupForm" method="post" action="#" onsubmit="return false">
 
 						<div class="inputForm">
 
-                            <input id="nombre" class="form-control" name="nombre" type="text" aria-label="Nombre y Apellidos" placeholder="Nombre y Apellidos">
+							<input id="nombre" class="form-control" name="nombre" type="text" placeholder="Nombre y Apellidos">
 
 						</div>
 
@@ -276,7 +282,7 @@
 
 						<div class="inputForm itemCenter">
 
-                             <input id="telefono" class="form-control" type="text" name="telefono" aria-label="Teléfono" placeholder="Teléfono" /><br/>
+    						 <input id="telefono" class="form-control" type="text" name="telefono" placeholder="Teléfono" /><br/> 
 
 						</div>
 
@@ -284,7 +290,7 @@
 
 						<div class="inputForm itemRight">
 
-                            <input id="email"  class="form-control"  name="email" type="email" aria-label="E-mail" placeholder="E-mail">
+							<input id="email"  class="form-control"  name="email" type="email" placeholder="E-mail">
 
 						</div>
 
@@ -326,7 +332,7 @@
 
 							<div class="btnForm">
 
-								<input type="submit" disabled class="btn" value="Enviar">
+								<input type="submit" class="btn" value="Enviar">
 
 							</div>
 
@@ -674,7 +680,7 @@
 
 				<div id="ico_facebook">
 
-					<a aria-label="Facebook de Living" href="https://www.facebook.com/modeloliving/" target="_blank" rel="noopener noreferrer"><svg version="1.1" id="btn_Facebook" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/" x="0px" y="0px" width="31px" height="31px" viewBox="0 0 31 31" style="enable-background:new 0 0 31 31;" xml:space="preserve">
+					<a href="https://www.facebook.com/modeloliving/" target="_blank" rel="noopener noreferrer"><svg version="1.1" id="btn_Facebook" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/" x="0px" y="0px" width="31px" height="31px" viewBox="0 0 31 31" style="enable-background:new 0 0 31 31;" xml:space="preserve">
 
 					    <circle class="st1_icoFacebook" cx="14.5" cy="14.5" r="14"/>
 
@@ -692,7 +698,7 @@
 
 				<div id="ico_instagram">
 
-                    <a href="https://www.instagram.com/living_consultoria_del_hogar/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Living">
+					<a href="https://www.instagram.com/living_consultoria_del_hogar/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Living">
 						<svg version="1.1" id="btn_Instagram" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" width="31px" height="31px" viewBox="0 0 31 31" style="enable-background:new 0 0 31 31;" xml:space="preserve">
 							<circle class="st1_icoInstagram" cx="14.5" cy="14.5" r="14"/>
 							<path class="st0_icoInstagram" d="M14.5,9.3c1.7,0,1.9,0,2.6,0c0.6,0,0.9,0.1,1.1,0.2c0.3,0.1,0.5,0.2,0.7,0.4c0.2,0.2,0.3,0.4,0.4,0.7
@@ -760,14 +766,6 @@
 
 
 	</div><!-- Cierre Wrapper -->
-<script>
-document.addEventListener('keydown', function (e) {
-  if (e.target.matches('[role="button"][tabindex="0"]') && (e.key === 'Enter' || e.key === ' ')) {
-    e.preventDefault();
-    if (!e.repeat) e.target.click();
-  }
-});
-</script>
 </body>
 
 </html>

@@ -372,7 +372,6 @@ body {
     max-height: 700px;
     color: #fff;
     background: url(https://www.liv-ing.com/pisosliving/images/bg_home.jpg) center center no-repeat;
-        background-image: image-set(url("../../media/c94fda4e61.avif") type("image/avif"), url("https://www.liv-ing.com/pisosliving/images/bg_home.jpg") 1x);
     background-size: cover;
     display: flex;
     justify-content: center;
@@ -381,7 +380,6 @@ body {
     @media only screen and (max-width: 768px) {
       #wrapper #seccion_video {
         background: url(https://www.liv-ing.com/pisosliving/images/bg_home_mobile.jpg) top center no-repeat;
-        background-image: image-set(url("../../media/83163fd235.avif") type("image/avif"), url("https://www.liv-ing.com/pisosliving/images/bg_home_mobile.jpg") 1x);
         background-size: cover; } }
     #wrapper #seccion_video #cont_video {
       width: 90%;
@@ -949,7 +947,7 @@ textarea:-webkit-autofill:focus,
       #wrapper #footer #contFoo #redes {
         position: relative;
         float: right;
-        width: auto;
+        width: 35px;
         text-align: right;
         white-space: nowrap; }
         #wrapper #footer #contFoo #redes #ico_facebook {
@@ -1191,26 +1189,3 @@ textarea:-webkit-autofill:focus,
 								content:  url(https://www.liv-ing.com/pisosliving/images/check_plan.png);
 								padding: 0px 10px 0px 0px;
 							}*/ }
-
-#wrapper :focus-visible, #overbox3 :focus-visible { outline: 3px solid #00534d; outline-offset: 3px; box-shadow: 0 0 0 3px white; }
-
-/* Preserve the desktop grid while keeping both social icons inside the viewport. */
-@media (min-width: 1025px) {
-  #wrapper #footer #redes, #wrapper #footer #contFoo #redes {
-    width: 35px; display: flex; justify-content: flex-end; gap: 4px;
-  }
-  #wrapper #footer #redes > div { flex: none; }
-}
-#overbox3 a[onclick], #gracias #cont_gracias #btn_gracias,
-#wrapper .btn_llamamos > p, #wrapper #txt_sec2 .numerito,
-#wrapper #cont_sec1 > .titular > h2, #wrapper #cont_sec4 > .titular > h2,
-#wrapper #cont_sec5 > .titular > h2, #wrapper #txt_sec2 .titular h2 span {
-  color: #006e66 !important;
-}
-#wrapper #cont_sec6 > .titular > h2, #wrapper #cont_sec_llamamos > h2 {
-  color: #073934 !important;
-}
-#wrapper #sec_4 .metodo-cta, #gracias #cont_gracias #btn_gracias:hover {
-  background-color: #006e66 !important;
-  color: white !important;
-}
