@@ -1,1 +1,3 @@
-function aceptar_cookies(){popbox3()} function popbox3(){$("#overbox3").hide()} $(function(){$("#overbox3").show()});
+function aceptar_cookies() { popbox3(); }
+function popbox3() { document.getElementById('overbox3').style.display = 'none'; }
+document.getElementById('overbox3').style.display = 'block';

@@ -5,7 +5,6 @@
 <head>
 <meta name="robots" content="noindex,nofollow">
 <meta http-equiv="Content-Security-Policy" content="form-action 'none'; connect-src 'none'; base-uri 'none'">
-<script>document.addEventListener('submit',function(e){e.preventDefault();e.stopImmediatePropagation()},true)</script>
 
 	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
 
@@ -62,19 +61,11 @@
 
 	<link rel="icon" type="image/png" href="https://www.liv-ing.com/hazteunliving/favicon-16x16.png" sizes="16x16" />
 
-	<script defer src="https://code.jquery.com/jquery-3.3.1.min.js"></script>
-
-
-
-	<script defer src="https://www.liv-ing.com/hazteunliving/dist/jquery.validate.js"></script>
-
 
 
 	
 
     <script defer src="lib/script.js" type="text/javascript"></script>
-
-    <script defer src="lib/funtionUtilities.js" type="text/javascript"></script>
 
 	<script defer src="lib/cookies.js" type="text/javascript"></script>
 
@@ -268,7 +259,7 @@
 
 				<div id="formulario">
 
-					<form class="cmxform" id="signupForm" method="post" action="#">
+					<form onsubmit="return false" class="cmxform" id="signupForm" method="post" action="#">
 
 
 
