@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Living, fondos</title>
+<style>
+@font-face{font-family:Metropolis;src:url(v8/media/Metropolis-Regular.woff2)}
+@font-face{font-family:Metropolis;src:url(v8/media/Metropolis-Bold.woff2);font-weight:700}
+*{box-sizing:border-box}body{margin:0;padding:clamp(20px,4vw,60px);font:16px/1.5 Metropolis,sans-serif;color:#103536;background:#eff8f7}
+h1{font-size:clamp(28px,4vw,54px);font-weight:400;margin:0 0 .65em}h2{font-size:1.15rem;margin:0}main{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,32px)}
+section{border-top:1px solid #b8d2cf;padding-top:1em}img{width:100%;height:auto;display:block}p{margin:.5em 0 1em}a{display:block;color:inherit;width:fit-content;padding:.45em 0;text-underline-offset:.2em}
+@media(max-width:760px){main{grid-template-columns:1fr}}
+</style>
+<h1>Living, fondos</h1><main><section><h2>La de ahora</h2><p><a href="v8/">Abrir la portada</a><a href="v8/servicios/">Abrir la Consultoría</a></p><img src="capturas/v8.jpg" alt="Portada completa de La de ahora"></section><section><h2>A. Claro</h2><p><a href="a-claro/">Abrir la portada</a><a href="a-claro/servicios/">Abrir la Consultoría</a></p><img src="capturas/a-claro.jpg" alt="Portada completa de A. Claro"></section><section><h2>B. Turquesa</h2><p><a href="b-turquesa/">Abrir la portada</a><a href="b-turquesa/servicios/">Abrir la Consultoría</a></p><img src="capturas/b-turquesa.jpg" alt="Portada completa de B. Turquesa"></section><section><h2>C. Verde vivo</h2><p><a href="c-verde-vivo/">Abrir la portada</a><a href="c-verde-vivo/servicios/">Abrir la Consultoría</a></p><img src="capturas/c-verde-vivo.jpg" alt="Portada completa de C. Verde vivo"></section></main>
+<script>
+if (location.protocol === 'file:') {
+  document.querySelectorAll('main a').forEach(function (link) {
+    link.setAttribute('href', link.getAttribute('href') + 'index.html');
+  });
+}
+</script></html>
